@@ -10,6 +10,11 @@
 * lxml==4.3.2
 * beautifulsoup4==4.7.1
 
+***
+用pip安装以上python3的模块，然后在web4note文件夹里的——init——.py文件里给NOTEROOT（预备存入笔记的路径）和NEWNOTEDIR（预备导入的笔记的路径）参数附上对应的路径，最后根目录运行run.py跑flask服务就可以了，默认打开localhost：5000应该就可以看到界面
+***
+
+
 分为列表页（采用了[dataTables](https://www.datatables.net)）和笔记单页（参考[深入理解javascript中的富文本编辑](https://www.cnblogs.com/xiaohuochai/p/5884206.html#anchor2)）两部分：
 ![列表](https://github.com/highwindmx/Web4Note/blob/master/wiki/Snipaste_2019-04-10_12-29-51.PNG)
 ![单页](https://github.com/highwindmx/Web4Note/blob/master/wiki/Snipaste_2019-04-10_12-30-16.PNG)
